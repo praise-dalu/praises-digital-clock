@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+    color: gold;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+#clock {
+    font-size: 48px;
+    margin: 20px 0;
+    color: red;
+}
+
+#stopwatch {
+    font-size: 48px;
+    margin: 20px 0;
+    color: green;
+}
+
+.controls button {
+    font-size: 16px;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.controls button:hover {
+    background-color: darkgreen;
+}
+
+.controls button#stop {
+    background-color: red;
+}
+
+.controls button#stop:hover {
+    background-color: darkred;
+}
+
+.controls button#reset {
+    background-color: yellow;
+    color: black;
+}
+
+.controls button#reset:hover {
+    background-color: gold;
+}
